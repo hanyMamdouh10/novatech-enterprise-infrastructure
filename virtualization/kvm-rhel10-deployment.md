@@ -17,3 +17,11 @@
 - **Hardening Drop-in:** `/etc/ssh/sshd_config.d/99-novatech-hardening.conf` (`PermitRootLogin no`, `PasswordAuthentication no`, `KbdInteractiveAuthentication no`)
 - **Verification:** `ssh -o PubkeyAuthentication=no ntadmin@10.10.40.10` returned `Permission denied (publickey)`
 - **Host Security:** SELinux `Enforcing`, `firewalld` active (`public` zone)
+
+## 4. Storage & LVM Configuration (`/dev/vdb`)
+- **Virtual Disk:** 10 GiB VirtIO (`nt-core-01-data.qcow2` attached as `/dev/vdb`)
+- **Volume Group:** `vg_novatech` (9 GiB allocated, 1 GiB free for online expansion)
+- **Logical Volumes (`XFS` mounted via UUID in `/etc/fstab`):**
+  - `/dev/vg_novatech/lv_hr` (3.0 GiB) -> `/srv/novatech/hr`
+  - `/dev/vg_novatech/lv_finance` (3.0 GiB) -> `/srv/novatech/finance`
+  - `/dev/vg_novatech/lv_shared` (3.0 GiB) -> `/srv/novatech/shared`
