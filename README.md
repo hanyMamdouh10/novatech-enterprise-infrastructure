@@ -10,7 +10,7 @@ End-to-end design, deployment, hardening, monitoring, automation, and disaster r
 | **Module 01** | Infrastructure Requirements & Architecture Design | Verified |
 | **Module 02** | Enterprise Networking (VLANs, Routing, Segmentation) | Verified |
 | **Module 03** | Red Hat Enterprise Linux (RHEL) Infrastructure & LVM | Verified |
-| **Module 04** | Enterprise Network Services (DNS, DHCP, Web, File) | Planned |
+| **Module 04** | Enterprise Network Services (DNS, DHCP, Web, File) | Verified |
 | **Module 05** | Infrastructure Security & Hardening (Firewalld, SELinux, SSH) | Planned |
 | **Module 06** | Infrastructure Monitoring & Alerting | Planned |
 | **Module 07** | Infrastructure Automation (Bash & Ansible) | Planned |
