@@ -16,3 +16,6 @@ End-to-end design, deployment, hardening, monitoring, automation, and disaster r
 | **Module 07** | Infrastructure Automation (Bash & Ansible) | Planned |
 | **Module 08** | Backup & Disaster Recovery (Rsync, Cron, RPO/RTO) | Planned |
 | **Module 09** | Enterprise Troubleshooting (20+ RCA Scenarios) | Planned |
+
+## Architecture Diagram (`v1.0.0`)
+![NovaTech Enterprise Infrastructure Architecture](architecture/novatech-architecture-v1.png)
